@@ -1,4 +1,4 @@
-Pass = An assertion pass
+Pass = An assertion passed
 
 Fail = An assertion failed (not being fulfilled)
 
